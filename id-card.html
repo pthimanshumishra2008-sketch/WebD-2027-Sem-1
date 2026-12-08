@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABES ID Card</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ddd;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.id-card {
+    width: 850px;
+    background: white;
+    border: 2px solid #aaa;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    background: #641b29;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 20px;
+}
+
+/* Exact Shield Logo Layout */
+.logo-container {
+    width: 65px;
+    height: 78px;
+    flex-shrink: 0;
+}
+
+.logo-container svg {
+    width: 100%;
+    height: 100%;
+}
+
+.header h1 {
+    font-size: 30px;
+}
+
+.header p {
+    font-size: 17px;
+    margin-top: 5px;
+}
+
+.code {
+    margin-left: auto;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Address */
+.address {
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Content */
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    align-items: center;
+}
+
+.details {
+    width: 70%;
+}
+
+.details p {
+    font-size: 17px;
+    margin-bottom: 19px;
+    border-bottom: 1px dotted gray;
+    padding-bottom: 7px;
+}
+
+.details b {
+    color: #333;
+}
+
+/* Photo (Circular Layout) */
+.photo {
+    width: 160px;
+    height: 160px;
+    border: 3px solid #333;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background-color: #eee;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.footer div {
+    width: 45%;
+    border-top: 1px solid #333;
+    padding-top: 8px;
+}
+
+@media(max-width: 600px) {
+    .id-card {
+        width: 95%;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .code {
+        display: none;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .details {
+        width: 68%;
+    }
+
+    .details p {
+        font-size: 12px;
+    }
+
+    .photo {
+        width: 100px;
+        height: 100px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="id-card">
+
+    <div class="header">
+
+        <!-- ABES Shield Logo -->
+        <div class="logo-container">
+            <svg viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
+                <!-- Outer Shield -->
+                <path d="M 10 5 L 90 5 L 90 60 C 90 90 50 110 50 110 C 50 110 10 90 10 60 Z" 
+                      fill="#4A0410" stroke="#F4B41A" stroke-width="3"/>
+                <!-- ABES Text -->
+                <text x="50" y="28" text-anchor="middle" fill="#F4B41A" 
+                      font-family="Arial, sans-serif" font-weight="bold" font-size="20">ABES</text>
+                <!-- Pattern Outer Ring -->
+                <circle cx="50" cy="62" r="24" fill="none" stroke="#F4B41A" stroke-width="3" stroke-dasharray="4,2"/>
+                <!-- Golden Inner Circle -->
+                <circle cx="50" cy="62" r="18" fill="#F7C624"/>
+                <!-- Flame / Motif -->
+                <path d="M 38 66 Q 50 48 62 66 Q 50 61 38 66 Z" fill="#641b29"/>
+                <!-- Est. 2000 text -->
+                <text x="50" y="117" text-anchor="middle" fill="#F4B41A" 
+                      font-family="Arial, sans-serif" font-size="8">Est. 2000</text>
+            </svg>
+        </div>
+
+        <div>
+            <h1>ABES Engineering College</h1>
+            <p>(Autonomous College)</p>
+        </div>
+
+        <div class="code">
+            (College Code - 032)
+        </div>
+
+    </div>
+
+    <div class="address">
+        19th KM Stone, NH-09, Ghaziabad - 201009, UP, India
+    </div>
+
+    <div class="content">
+
+        <div class="details">
+
+            <p><b>Session:</b> 2026-27</p>
+
+            <p><b>Admission Number:</b> 2026B01010806</p>
+
+            <p><b>Name:</b> Himanshu Mishra</p>
+
+            <p><b>Father's Name:</b> Rajendra Kumar</p>
+
+            <p><b>Course:</b> B.Tech (CSE)</p>
+
+            <p><b>Day Scholar/Hosteller:</b> Day Scholar</p>
+
+            <p><b>Issuing Date :</b> 07/08/2026</p>
+
+        </div>
+
+        <div class="photo">
+            <!-- Replace Student_Photo.jpeg with your image file path -->
+            <img src="Student_Photo.jpeg" alt="Student Photo">
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <div>
+            Sign. of Verifying Authority
+        </div>
+
+        <div>
+            Authorised Signatory
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
