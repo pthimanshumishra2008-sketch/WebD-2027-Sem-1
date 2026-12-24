@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #222;
+      padding: 15px 25px;
+      position: relative;
+    }
+    .logo {
+      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+    .right-links {
+      display: flex;
+      gap: 25px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .right-links a {
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: orange;
+    }
+    .welcome {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .welcome h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .welcome p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    /* Hamburger button - PC pe chhupa rahega */
+    .hamburger {
+      display: none;
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* ===== MOBILE RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .hamburger {
+        display: block;
+      }
+      .nav-links {
+        display: none; /* pehle chhupa do */
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #222;
+        padding: 20px;
+        gap: 15px;
+        text-align: center;
+      }
+      .nav-links.active {
+        display: flex; /* click pe dikhao */
+      }
+      .right-links {
+        gap: 15px;
+      }
+      .right-links a {
+        font-size: 14px;
+      }
+      .logo {
+        font-size: 20px;
+      }
+      .welcome h2 {
+        font-size: 24px;
+      }
+      .welcome p {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">ShopEase</div>
+
+    <ul class="nav-links" id="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="right-links">
+      <a href="#">Cart 🛒</a>
+      <a href="#">Login</a>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </div>
+  </nav>
+
+  <div class="welcome">
+    <h2>Welcome to ShopEase!</h2>
+    <p>Your one-stop destination for all shopping needs.</p>
+  </div>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("menu").classList.toggle("active");
+  }
+</script>
+
+<!-- Student Details
+Name:- Himanshu Mishra
+Admission Number:- 2026B01010806
+Serial Number:- 13
+Class:- CSE-7 -->
+
+</body>
+</html>
