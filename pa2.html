@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practical Assesment 2</title>
+<style>
+    * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  body {
+    padding: 20px;
+  }
+  .plans {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid black;
+    padding: 30px;
+    max-width: 900px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+  }
+  .plan {
+    border: 1px solid black;
+    padding: 30px;
+    text-align: center;
+    width: 200px;
+    flex: 1;
+    min-width: 180px;
+  }
+  .featured {
+    border: 2px solid blue;
+    background-color: #eaf3ff;
+    padding: 50px 30px;
+  }
+
+  /* RESPONSIVE - Mobile ke liye */
+  @media (max-width: 600px) {
+    .plans {
+      flex-direction: column;
+      padding: 20px;
+    }
+    .plan {
+      width: 100%;
+    }
+    .featured {
+      padding: 30px; /* Mobile pe bada wala normal ho jayega */
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="plans">
+  <div class="plan">
+    <p>Basic</p>
+    <h3>Rs. 0</h3>
+    <p>1 Project</p>
+  </div>
+
+  <div class="plan featured">
+    <p>Pro</p>
+    <h3>Rs. 499</h3>
+    <p>10 Projects</p>
+    <p>Email Support</p>
+  </div>
+
+  <div class="plan">
+    <p>Team</p>
+    <h3>Rs. 999</h3>
+    <p>Unlimited</p>
+  </div>
+</div>
+
+</body>
+</html>
